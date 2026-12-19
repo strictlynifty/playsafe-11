@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Soft tactile sticker drop shadow (invisible on obsidian dark, pops crisply on light grounds) -->
+    <filter id="stickerShadow" x="-16%" y="-16%" width="132%" height="132%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#050814" flood-opacity="0.25"/>
+    </filter>
+
+    <!-- Die-cut white vinyl sticker sheen -->
+    <linearGradient id="stickerGrad" x1="12%" y1="6%" x2="88%" y2="94%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FAFBFD"/>
+      <stop offset="100%" stop-color="#ECEFF5"/>
+    </linearGradient>
+
+    <!-- Bold liquid-chrome outer bevel base -->
+    <linearGradient id="chromeBase" x1="8%" y1="6%" x2="92%" y2="94%">
+      <stop offset="0%" stop-color="#586278"/>
+      <stop offset="12%" stop-color="#F7FAFF"/>
+      <stop offset="24%" stop-color="#222836"/>
+      <stop offset="38%" stop-color="#D4E8FF"/>
+      <stop offset="50%" stop-color="#1E2432"/>
+      <stop offset="65%" stop-color="#F2F7FF"/>
+      <stop offset="78%" stop-color="#2D3446"/>
+      <stop offset="90%" stop-color="#D9E6FA"/>
+      <stop offset="100%" stop-color="#485266"/>
+    </linearGradient>
+
+    <!-- Iridescent rainbow reflection on chrome rim -->
+    <linearGradient id="chromeHolo" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#7FFFD4" stop-opacity="0.35"/>
+      <stop offset="25%" stop-color="#B388FF" stop-opacity="0.32"/>
+      <stop offset="52%" stop-color="#FFD166" stop-opacity="0.32"/>
+      <stop offset="76%" stop-color="#5CE1E6" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#FF6FD8" stop-opacity="0.36"/>
+    </linearGradient>
+
+    <!-- Tubular chrome highlight ridge -->
+    <linearGradient id="chromeTubeHi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="22%" stop-color="#9EB4D8" stop-opacity="0.45"/>
+      <stop offset="46%" stop-color="#1B202E" stop-opacity="0.78"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="86%" stop-color="#6D7A94" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <!-- Continuous rich holographic foil undercoat (prevents any seam in the narrow gap between the two 1s!) -->
+    <linearGradient id="holoUndercoat" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#76D8FF"/>
+      <stop offset="26%" stop-color="#9B96FF"/>
+      <stop offset="50%" stop-color="#73F4D4"/>
+      <stop offset="74%" stop-color="#85B8FF"/>
+      <stop offset="100%" stop-color="#C278FF"/>
+    </linearGradient>
+
+    <!-- FACET 1: LEFT (rich violet-indigo top -> warm rainbow/gold/pink vertical glint -> emerald-mint lower-mid -> lavender bottom) -->
+    <linearGradient id="holoLeft" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#7E78FF"/>
+      <stop offset="22%" stop-color="#B87EFF"/>
+      <stop offset="40%" stop-color="#FF94CE"/>
+      <stop offset="52%" stop-color="#FFE18C"/>
+      <stop offset="68%" stop-color="#5DF0C8"/>
+      <stop offset="86%" stop-color="#4FD8E8"/>
+      <stop offset="100%" stop-color="#8E7BFF"/>
+    </linearGradient>
+    <radialGradient id="holoLeftFlare" cx="26%" cy="46%" r="38%">
+      <stop offset="0%" stop-color="#FFF7CC" stop-opacity="0.80"/>
+      <stop offset="32%" stop-color="#FF7FD0" stop-opacity="0.45"/>
+      <stop offset="68%" stop-color="#5DF0C8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#5DF0C8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- FACET 2: TOP (mint/violet TL -> crisp emerald-cyan over 11 -> radiant warm gold-pearl flare -> deep lavender tip) -->
+    <linearGradient id="holoTop" x1="14%" y1="12%" x2="88%" y2="70%">
+      <stop offset="0%" stop-color="#5EEFD0"/>
+      <stop offset="18%" stop-color="#A87BFF"/>
+      <stop offset="38%" stop-color="#5CE8D6"/>
+      <stop offset="56%" stop-color="#8CFCD8"/>
+      <stop offset="70%" stop-color="#FFE07A"/>
+      <stop offset="84%" stop-color="#B884FF"/>
+      <stop offset="100%" stop-color="#7E8BFF"/>
+    </linearGradient>
+    <radialGradient id="holoTopGold" cx="63%" cy="35%" r="25%">
+      <stop offset="0%" stop-color="#FFFCE6" stop-opacity="0.92"/>
+      <stop offset="38%" stop-color="#FFD05C" stop-opacity="0.68"/>
+      <stop offset="74%" stop-color="#7FFFD4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFD05C" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- FACET 3: BOTTOM-RIGHT (emerald-mint bottom-left -> bright aqua/cyan along lower edge -> vivid magenta-violet tip) -->
+    <linearGradient id="holoBot" x1="20%" y1="88%" x2="88%" y2="46%">
+      <stop offset="0%" stop-color="#48E6B8"/>
+      <stop offset="28%" stop-color="#5FE2E6"/>
+      <stop offset="52%" stop-color="#80A4FF"/>
+      <stop offset="74%" stop-color="#A674FF"/>
+      <stop offset="90%" stop-color="#FF68D6"/>
+      <stop offset="100%" stop-color="#C86BFF"/>
+    </linearGradient>
+    <radialGradient id="holoBotMint" cx="46%" cy="74%" r="32%">
+      <stop offset="0%" stop-color="#7FFFD4" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#5CE1E6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#5CE1E6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="holoBotTip" cx="79%" cy="54%" r="26%">
+      <stop offset="0%" stop-color="#FF62DA" stop-opacity="0.75"/>
+      <stop offset="48%" stop-color="#8D6EFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5CE1E6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Domed metallic foil sheen & subtle edge depth -->
+    <linearGradient id="foilSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="72%" stop-color="#111626" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <!-- Recessed chrome bevel frame for the italic 11 -->
+    <linearGradient id="oneChromeOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="28%" stop-color="#CFE0F7"/>
+      <stop offset="54%" stop-color="#4B556B"/>
+      <stop offset="80%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#90A0BA"/>
+    </linearGradient>
+    <linearGradient id="oneChromeWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121620"/>
+      <stop offset="42%" stop-color="#424C60"/>
+      <stop offset="72%" stop-color="#181D29"/>
+      <stop offset="100%" stop-color="#D4E2F6"/>
+    </linearGradient>
+    <linearGradient id="obsidianFill" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#030406"/>
+      <stop offset="45%" stop-color="#0A0C12"/>
+      <stop offset="54%" stop-color="#020304"/>
+      <stop offset="100%" stop-color="#080A10"/>
+    </linearGradient>
+
+    <clipPath id="foilClip">
+      <path d="M 252.00,229.74 A 46.00,46.00 0 0,1 321.03,189.92 L 809.14,472.18 A 46.00,46.00 0 0,1 809.14,551.82 L 321.03,834.08 A 46.00,46.00 0 0,1 252.00,794.26 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- 1. Die-cut white vinyl sticker base -->
+  <g filter="url(#stickerShadow)">
+    <path d="M 192.07,229.76 A 106.00,106.00 0 0,1 351.13,138.00 L 839.28,420.23 A 106.00,106.00 0 0,1 839.28,603.77 L 351.13,886.00 A 106.00,106.00 0 0,1 192.07,794.24 Z" fill="url(#stickerGrad)" stroke="#E2E6EE" stroke-width="1.5"/>
+  </g>
+
+  <!-- 2. Bold 3D tubular metallic chrome bevel rim -->
+  <path d="M 224.03,229.75 A 74.00,74.00 0 0,1 335.08,165.69 L 823.21,447.94 A 74.00,74.00 0 0,1 823.21,576.06 L 335.08,858.31 A 74.00,74.00 0 0,1 224.03,794.25 Z" fill="url(#chromeBase)" stroke="#1E2330" stroke-width="4"/>
+  <path d="M 224.03,229.75 A 74.00,74.00 0 0,1 335.08,165.69 L 823.21,447.94 A 74.00,74.00 0 0,1 823.21,576.06 L 335.08,858.31 A 74.00,74.00 0 0,1 224.03,794.25 Z" fill="url(#chromeHolo)"/>
+  <path d="M 233.02,229.75 A 65.00,65.00 0 0,1 330.56,173.48 L 818.69,455.73 A 65.00,65.00 0 0,1 818.69,568.27 L 330.56,850.52 A 65.00,65.00 0 0,1 233.02,794.25 Z"  fill="none" stroke="url(#chromeTubeHi)" stroke-width="9"/>
+  <path d="M 242.01,229.74 A 56.00,56.00 0 0,1 326.04,181.26 L 814.16,463.52 A 56.00,56.00 0 0,1 814.16,560.48 L 326.04,842.74 A 56.00,56.00 0 0,1 242.01,794.26 Z" fill="none" stroke="#191E2A" stroke-opacity="0.65" stroke-width="4.5"/>
+  <!-- Deep recessed trench framing the holographic foil -->
+  <path d="M 252.00,229.74 A 46.00,46.00 0 0,1 321.03,189.92 L 809.14,472.18 A 46.00,46.00 0 0,1 809.14,551.82 L 321.03,834.08 A 46.00,46.00 0 0,1 252.00,794.26 Z" fill="#141822" stroke="#141822" stroke-width="9"/>
+
+  <!-- 3. Three prismatic holographic foil facets -->
+  <g clip-path="url(#foilClip)">
+    <!-- Smooth continuous undercoat so center bridge between 1s is seamless -->
+    <path d="M 252.00,229.74 A 46.00,46.00 0 0,1 321.03,189.92 L 809.14,472.18 A 46.00,46.00 0 0,1 809.14,551.82 L 321.03,834.08 A 46.00,46.00 0 0,1 252.00,794.26 Z" fill="url(#holoUndercoat)"/>
+
+    <!-- Left facet -->
+    <path d="M 80,80 L 256,196 L 402,370 L 412,480 L 344,704 L 256,828 L 80,950 Z" fill="url(#holoLeft)"/>
+    <path d="M 80,80 L 256,196 L 402,370 L 412,480 L 344,704 L 256,828 L 80,950 Z" fill="url(#holoLeftFlare)"/>
+
+    <!-- Top facet -->
+    <path d="M 80,80 L 256,196 L 402,370 L 420,460 L 535,510 L 570,560 L 828,488 L 960,460 L 960,80 Z" fill="url(#holoTop)"/>
+    <path d="M 80,80 L 256,196 L 402,370 L 420,460 L 535,510 L 570,560 L 828,488 L 960,460 L 960,80 Z" fill="url(#holoTopGold)"/>
+
+    <!-- Bottom-right facet -->
+    <path d="M 80,950 L 256,828 L 344,704 L 410,560 L 535,555 L 570,560 L 828,488 L 960,460 L 960,950 Z" fill="url(#holoBot)"/>
+    <path d="M 80,950 L 256,828 L 344,704 L 410,560 L 535,555 L 570,560 L 828,488 L 960,460 L 960,950 Z" fill="url(#holoBotMint)"/>
+    <path d="M 80,950 L 256,828 L 344,704 L 410,560 L 535,555 L 570,560 L 828,488 L 960,460 L 960,950 Z" fill="url(#holoBotTip)"/>
+
+    <!-- Smooth continuous lavender-cyan bridge over the gap between the two 1s -->
+    <path d="M 412,380 L 538,380 L 496,650 L 380,650 Z" fill="url(#holoUndercoat)" fill-opacity="0.82"/>
+
+    <!-- Domed metallic satin sheen -->
+    <path d="M 252.00,229.74 A 46.00,46.00 0 0,1 321.03,189.92 L 809.14,472.18 A 46.00,46.00 0 0,1 809.14,551.82 L 321.03,834.08 A 46.00,46.00 0 0,1 252.00,794.26 Z" fill="url(#foilSheen)"/>
+
+    <!-- Subtle inner shadow rim around foil perimeter for embossed depth -->
+    <path d="M 252.00,229.74 A 46.00,46.00 0 0,1 321.03,189.92 L 809.14,472.18 A 46.00,46.00 0 0,1 809.14,551.82 L 321.03,834.08 A 46.00,46.00 0 0,1 252.00,794.26 Z" fill="none" stroke="#161C2E" stroke-opacity="0.45" stroke-width="14"/>
+    <!-- Bright specular inner catchlight just inside the foil edge -->
+    <path d="M 256.99,229.74 A 41.00,41.00 0 0,1 318.52,194.24 L 806.62,476.51 A 41.00,41.00 0 0,1 806.62,547.49 L 318.52,829.76 A 41.00,41.00 0 0,1 256.99,794.26 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.82" stroke-width="4.5"/>
+
+    <!-- 4. Three recessed diagonal chrome facet V-groove seams -->
+    <g stroke-linecap="round">
+      <!-- Outer bright chrome bevel lips -->
+      <line x1="256" y1="196" x2="402" y2="370" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="16"/>
+      <line x1="256" y1="828" x2="344" y2="704" stroke="#FFFFFF" stroke-opacity="0.90" stroke-width="16"/>
+      <line x1="828" y1="488" x2="570" y2="560" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="16"/>
+
+      <!-- Mid metallic bevel slope -->
+      <line x1="256" y1="196" x2="402" y2="370" stroke="#68748C" stroke-width="9.5"/>
+      <line x1="256" y1="828" x2="344" y2="704" stroke="#68748C" stroke-width="9.5"/>
+      <line x1="828" y1="488" x2="570" y2="560" stroke="#68748C" stroke-width="9.5"/>
+
+      <!-- Deep recessed dark chrome V-groove core -->
+      <line x1="256" y1="196" x2="402" y2="370" stroke="#141822" stroke-width="4.5"/>
+      <line x1="256" y1="828" x2="344" y2="704" stroke="#141822" stroke-width="4.5"/>
+      <line x1="828" y1="488" x2="570" y2="560" stroke="#141822" stroke-width="4.5"/>
+    </g>
+  </g>
+
+  <!-- Crisp inner chrome edge lip -->
+  <path d="M 252.00,229.74 A 46.00,46.00 0 0,1 321.03,189.92 L 809.14,472.18 A 46.00,46.00 0 0,1 809.14,551.82 L 321.03,834.08 A 46.00,46.00 0 0,1 252.00,794.26 Z" fill="none" stroke="#262D3D" stroke-width="2.5"/>
+
+  <!-- 5. Bold italic obsidian "11" with 3D debossed chrome inset bevels -->
+  <g stroke-linejoin="round">
+    <!-- Outer bright chrome raised lip -->
+    <path d="M 470,318 L 336,418 L 332,434 L 392,421 L 341,708 L 411,667 L 474,322 Z" fill="none" stroke="url(#oneChromeOuter)" stroke-width="22"/>
+    <path d="M 606,332 L 478,426 L 474,442 L 534,429 L 491,646 L 560,606 L 610,336 Z" fill="none" stroke="url(#oneChromeOuter)" stroke-width="22"/>
+
+    <!-- Mid recessed dark metallic bevel wall -->
+    <path d="M 470,318 L 336,418 L 332,434 L 392,421 L 341,708 L 411,667 L 474,322 Z" fill="none" stroke="url(#oneChromeWall)" stroke-width="12"/>
+    <path d="M 606,332 L 478,426 L 474,442 L 534,429 L 491,646 L 560,606 L 610,336 Z" fill="none" stroke="url(#oneChromeWall)" stroke-width="12"/>
+
+    <!-- Bright silver inner rim catchlight -->
+    <path d="M 470,318 L 336,418 L 332,434 L 392,421 L 341,708 L 411,667 L 474,322 Z" fill="none" stroke="#E4EEFC" stroke-opacity="0.62" stroke-width="3.5"/>
+    <path d="M 606,332 L 478,426 L 474,442 L 534,429 L 491,646 L 560,606 L 610,336 Z" fill="none" stroke="#E4EEFC" stroke-opacity="0.62" stroke-width="3.5"/>
+
+    <!-- Deep obsidian-black numerals -->
+    <path d="M 470,318 L 336,418 L 332,434 L 392,421 L 341,708 L 411,667 L 474,322 Z" fill="url(#obsidianFill)"/>
+    <path d="M 606,332 L 478,426 L 474,442 L 534,429 L 491,646 L 560,606 L 610,336 Z" fill="url(#obsidianFill)"/>
+  </g>
+</svg>
