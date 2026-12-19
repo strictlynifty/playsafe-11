@@ -1,0 +1,4 @@
+Logs/
+state.json
+state.undone_*.json
+*.log
